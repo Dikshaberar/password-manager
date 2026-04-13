@@ -1,0 +1,8 @@
+data/master.key
+data/vault.key
+data/vault.enc
+data/export.csv
+data/login_attempts.log
+__pycache__/
+.pytest_cache/
+*.pyc
